@@ -348,7 +348,7 @@ function index() {
                 <h3>Karnal Office</h3>
                 <p> Noormahal Palace, Nirmal Kutia Chowk </p>
                 <p> Sector-32, Karnal-Delhi (NCR), INDIA</p>
-                <p> Tel : +91 9996787891/92/93/97/904</p>
+                <p> Tel : +91 9996787891/92/93/97</p>
                 <p style={{ textDecoration: 'none' }}>
                   <a href='mailto:sales@noormahal.in '>sales@noormahal.in</a>{' '}
                   <br />
@@ -374,7 +374,7 @@ function index() {
                     Tel :{' '}
                     <a href='tel:+91 9996787891'>
                       {' '}
-                      +91 9996787891/92/93/97/904
+                      +91 9996787891/92/93/97
                     </a>
                   </li>
                   <li>
@@ -422,7 +422,7 @@ function index() {
                     Tel :{' '}
                     <a href='tel:+91 9996787891'>
                       {' '}
-                      +91 9996787891/92/93/97/904
+                      +91 9996787891/92/93/97
                     </a>
                   </li>
                   <li>
