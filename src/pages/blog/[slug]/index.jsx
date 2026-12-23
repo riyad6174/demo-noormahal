@@ -9,6 +9,15 @@ import { useRouter } from 'next/router';
 import React, { useCallback, useEffect, useState } from 'react';
 import { useForm } from 'react-hook-form';
 
+const NEW_YEAR_2025_SLUG =
+  'celebrate-new-year-2025-in-randeur-with-noormahal-palaces-exclusive-packages';
+
+// Blogs that show the New Year enquiry form (submitted to the "promotions" sheet)
+const NEW_YEAR_ENQUIRY_SLUGS = [
+  NEW_YEAR_2025_SLUG,
+  'new-year-package-near-delhi-noormahal-2027',
+];
+
 function Index({ data, slug }) {
   console.log(data, slug);
 
@@ -272,18 +281,19 @@ function Index({ data, slug }) {
                 </div>
               )}
             </div>
-            {slug ===
-              'celebrate-new-year-2025-in-randeur-with-noormahal-palaces-exclusive-packages' && (
+            {NEW_YEAR_ENQUIRY_SLUGS.includes(slug) && (
               <div className='row'>
-                <div className='col-lg-12 p-4'>
-                  <div className='container d-flex justify-content-center'>
-                    <img
-                      src='/assets/images/blog/af.jpg'
-                      alt='african-night'
-                      className=''
-                    />
+                {slug === NEW_YEAR_2025_SLUG && (
+                  <div className='col-lg-12 p-4'>
+                    <div className='container d-flex justify-content-center'>
+                      <img
+                        src='/assets/images/blog/af.jpg'
+                        alt='african-night'
+                        className=''
+                      />
+                    </div>
                   </div>
-                </div>
+                )}
                 <div className='col-lg-12 p-4'>
                   <div className='card-body rounded-0'>
                     <div className='container d-flex justify-content-center'>
